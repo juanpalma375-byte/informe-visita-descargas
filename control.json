@@ -1,7 +1,10 @@
 {
   "activa": true,
   "mensaje": "",
-  "dueno": [],
+  "dueno": [
+    "6E96-P9NF"
+  ],
   "bloqueados": [],
-  "permitidos": []
+  "permitidos": [],
+  "clientes": []
 }
