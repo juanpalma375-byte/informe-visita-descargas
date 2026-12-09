@@ -6,5 +6,6 @@
   ],
   "bloqueados": [],
   "permitidos": [],
-  "clientes": []
+  "clientes": [],
+  "soloLista": true
 }
