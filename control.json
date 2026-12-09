@@ -6,8 +6,14 @@
   ],
   "bloqueados": [],
   "permitidos": [
+    "ZS2T-8P7S",
     "6E96-P9NF"
   ],
-  "clientes": [],
-  "soloLista": true
+  "soloLista": true,
+  "clientes": [
+    {
+      "codigo": "ZS2T-8P7S",
+      "nombre": "Gricelda"
+    }
+  ]
 }
