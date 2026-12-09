@@ -5,7 +5,9 @@
     "6E96-P9NF"
   ],
   "bloqueados": [],
-  "permitidos": [],
+  "permitidos": [
+    "6E96-P9NF"
+  ],
   "clientes": [],
   "soloLista": true
 }
