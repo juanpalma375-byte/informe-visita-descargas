@@ -4,9 +4,10 @@
   "dueno": [
     "6E96-P9NF"
   ],
-  "bloqueados": [],
+  "bloqueados": [
+    "ZS2T-8P7S"
+  ],
   "permitidos": [
-    "ZS2T-8P7S",
     "6E96-P9NF"
   ],
   "soloLista": true,
