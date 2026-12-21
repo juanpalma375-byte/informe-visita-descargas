@@ -7,6 +7,7 @@
   "bloqueados": [],
   "permitidos": [
     "ZS2T-8P7S",
+    "HUG7-L7K2",
     "6E96-P9NF"
   ],
   "soloLista": true,
@@ -14,6 +15,10 @@
     {
       "codigo": "ZS2T-8P7S",
       "nombre": "Gricelda"
+    },
+    {
+      "codigo": "HUG7-L7K2",
+      "nombre": "Viviana"
     }
   ]
 }
